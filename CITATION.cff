@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "NHANES PAH-PD survey analysis workflow"
+message: "Please cite this software when using the acquisition or analysis workflow."
+type: software
+authors:
+  - family-names: Zhuohua
+    given-names: Cao
+license: MIT
+copyright: "2026 Cao Zhuohua"
+version: "1.0.0"
+keywords:
+  - NHANES
+  - polycyclic aromatic hydrocarbons
+  - Parkinson disease proxy
+  - survey-weighted regression
+  - R
